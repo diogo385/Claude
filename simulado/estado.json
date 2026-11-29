@@ -42,24 +42,24 @@
   "operacoes": 6,
   "rebalanceamentos": 0,
   "taxas": 1.05,
-  "ultima_execucao": "2026-11-28T21:00:27.129230-03:00",
+  "ultima_execucao": "2026-11-28T22:00:20.854014-03:00",
   "ops_dia": {
     "data": "2026-11-28",
     "n": 0
   },
   "ultimo_resumo": "2026-11-28",
   "ultimos_precos": {
-    "btc": 336117.0,
-    "eth": 9318.55,
-    "sol": 399.1,
-    "xrp": 5.319,
-    "bnb": 3125.0,
-    "link": 51.28,
+    "btc": 335276.0,
+    "eth": 9295.11,
+    "sol": 397.8,
+    "xrp": 5.304,
+    "bnb": 3120.0,
+    "link": 50.9,
     "ltc": 247.8,
-    "doge": 0.3215,
-    "ada": 0.824,
-    "avax": 36.57,
-    "near": 16.75
+    "doge": 0.3182,
+    "ada": 0.821,
+    "avax": 36.39,
+    "near": 16.72
   },
   "reserva": {
     "saldo": 500.0,
@@ -140,28 +140,28 @@
       },
       "doge": {
         "status": "posição aberta",
-        "queda": 0.0864,
-        "repique": 0.0197
+        "queda": 0.0958,
+        "repique": 0.0092
       },
       "ada": {
         "status": "caindo",
-        "queda": 0.1043,
-        "repique": 0.0148
+        "queda": 0.1076,
+        "repique": 0.0111
       },
       "avax": {
         "status": "caindo",
-        "queda": 0.1344,
-        "repique": 0.0156
+        "queda": 0.1387,
+        "repique": 0.0106
       },
       "near": {
         "status": "caindo",
-        "queda": 0.1749,
-        "repique": 0.017
+        "queda": 0.1764,
+        "repique": 0.0152
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-11-28T21:00:27.129230-03:00",
-  "ultimo_salvamento": "2026-11-28T21:00:27.129230-03:00",
+  "ultima_checagem_carteiras": "2026-11-28T22:00:20.854014-03:00",
+  "ultimo_salvamento": "2026-11-28T22:00:20.854014-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
     [
@@ -283,10 +283,15 @@
       "2026-11-28T21:00:27.129230-03:00",
       1828.16,
       1850.0
+    ],
+    [
+      "2026-11-28T22:00:20.854014-03:00",
+      1825.08,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0064,
+  "queda_24h": 0.0081,
   "tendencia": {
     "btc": {
       "alta": false,
