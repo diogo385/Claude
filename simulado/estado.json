@@ -42,24 +42,24 @@
   "operacoes": 6,
   "rebalanceamentos": 0,
   "taxas": 1.05,
-  "ultima_execucao": "2026-11-29T02:00:20.733309-03:00",
+  "ultima_execucao": "2026-11-29T03:00:20.318979-03:00",
   "ops_dia": {
     "data": "2026-11-29",
     "n": 0
   },
   "ultimo_resumo": "2026-11-28",
   "ultimos_precos": {
-    "btc": 334786.0,
-    "eth": 9277.99,
-    "sol": 397.2,
-    "xrp": 5.269,
-    "bnb": 3113.0,
-    "link": 51.76,
-    "ltc": 247.2,
-    "doge": 0.3177,
+    "btc": 336086.0,
+    "eth": 9315.98,
+    "sol": 399.9,
+    "xrp": 5.263,
+    "bnb": 3117.0,
+    "link": 52.43,
+    "ltc": 247.5,
+    "doge": 0.3191,
     "ada": 0.814,
     "avax": 36.23,
-    "near": 16.55
+    "near": 16.5
   },
   "reserva": {
     "saldo": 500.0,
@@ -135,13 +135,13 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.0608,
-        "repique": 0.0236
+        "queda": 0.0597,
+        "repique": 0.0248
       },
       "doge": {
         "status": "posição aberta",
-        "queda": 0.0972,
-        "repique": 0.0076
+        "queda": 0.0932,
+        "repique": 0.0121
       },
       "ada": {
         "status": "caindo",
@@ -155,20 +155,15 @@
       },
       "near": {
         "status": "caindo",
-        "queda": 0.1847,
-        "repique": 0.0049
+        "queda": 0.1872,
+        "repique": 0.0018
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-11-29T02:00:20.733309-03:00",
-  "ultimo_salvamento": "2026-11-29T02:00:20.733309-03:00",
+  "ultima_checagem_carteiras": "2026-11-29T03:00:20.318979-03:00",
+  "ultimo_salvamento": "2026-11-29T03:00:20.318979-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2026-11-28T02:00:21.227346-03:00",
-      1835.7,
-      1850.0
-    ],
     [
       "2026-11-28T03:00:22.120266-03:00",
       1829.12,
@@ -288,10 +283,15 @@
       "2026-11-29T02:00:20.733309-03:00",
       1823.03,
       1850.0
+    ],
+    [
+      "2026-11-29T03:00:20.318979-03:00",
+      1826.11,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0069,
+  "queda_24h": 0.0023,
   "tendencia": {
     "btc": {
       "alta": false,
