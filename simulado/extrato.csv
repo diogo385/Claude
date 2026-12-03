@@ -29,3 +29,4 @@ data_hora;conta;tipo;descricao;valor;taxa;saldo_reais
 2026-11-30 16:30;Principal;COMPRA;Compra de 0,000031 BTC a R$ 324.603,00;-10.22;0.0153;866.71
 2026-11-30 23:30;Satélite;VENDA;Venda de 75,3471 DOGE a R$ 0,3378 (venda automática do giro, lucro R$ 0,41);25.41;0.0382;892.12
 2026-11-30 23:30;Satélite;COMPRA;Compra de 0,671215 AVAX a R$ 37,19 (compra automática do giro);-25.00;0.0375;867.12
+2026-12-03 07:00;Principal;COMPRA;Compra de 0,000039 BTC a R$ 297.781,00;-11.59;0.0174;855.53
