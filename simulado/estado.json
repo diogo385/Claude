@@ -42,24 +42,24 @@
   "operacoes": 13,
   "rebalanceamentos": 7,
   "taxas": 1.2383676736089366,
-  "ultima_execucao": "2026-12-05T13:00:22.649585-03:00",
+  "ultima_execucao": "2026-12-05T13:15:14.311592-03:00",
   "ops_dia": {
     "data": "2026-12-05",
     "n": 4
   },
   "ultimo_resumo": "2026-12-05",
   "ultimos_precos": {
-    "btc": 249347.0,
-    "eth": 7600.38,
-    "sol": 319.6,
-    "xrp": 4.185,
-    "bnb": 2440.0,
-    "link": 40.98,
+    "btc": 250789.0,
+    "eth": 7617.5,
+    "sol": 320.5,
+    "xrp": 4.176,
+    "bnb": 2433.0,
+    "link": 40.79,
     "ltc": 185.3,
     "doge": 0.2483,
-    "ada": 0.688,
-    "avax": 30.46,
-    "near": 15.22
+    "ada": 0.685,
+    "avax": 30.3,
+    "near": 15.0
   },
   "reserva": {
     "saldo": 375.0,
@@ -154,30 +154,25 @@
       },
       "ada": {
         "status": "caindo",
-        "queda": 0.2522,
-        "repique": 0.0284
+        "queda": 0.2554,
+        "repique": 0.0239
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.2742,
-        "repique": 0.0076
+        "queda": 0.2781,
+        "repique": 0.0023
       },
       "near": {
         "status": "caindo",
-        "queda": 0.2454,
+        "queda": 0.2563,
         "repique": 0.0
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-05T13:00:22.649585-03:00",
-  "ultimo_salvamento": "2026-12-05T13:00:22.649585-03:00",
+  "ultima_checagem_carteiras": "2026-12-05T13:15:14.311592-03:00",
+  "ultimo_salvamento": "2026-12-05T13:15:14.311592-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2026-12-04T13:00:27.113679-03:00",
-      1743.67,
-      1850.0
-    ],
     [
       "2026-12-04T14:00:28.915593-03:00",
       1739.95,
@@ -317,10 +312,15 @@
       "2026-12-05T13:00:22.649585-03:00",
       1617.82,
       1850.0
+    ],
+    [
+      "2026-12-05T13:15:14.311592-03:00",
+      1619.01,
+      1850.0
     ]
   ],
-  "trava_queda": true,
-  "queda_24h": 0.0722,
+  "trava_queda": false,
+  "queda_24h": 0.0695,
   "tendencia": {
     "btc": {
       "alta": false,
