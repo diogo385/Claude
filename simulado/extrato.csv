@@ -32,3 +32,7 @@ data_hora;conta;tipo;descricao;valor;taxa;saldo_reais
 2026-12-03 07:00;Principal;COMPRA;Compra de 0,000039 BTC a R$ 297.781,00;-11.59;0.0174;855.53
 2026-12-04 16:00;Principal;COMPRA;Compra de 0,000037 BTC a R$ 279.872,00;-10.34;0.0155;845.19
 2026-12-05 07:30;Principal;COMPRA;Compra de 0,000049 BTC a R$ 251.940,00;-12.35;0.0185;832.84
+2026-12-05 10:00;Reserva;TRANSFERÊNCIA;Reserva → carteira principal: R$ 125,00 (degrau de 20%);0.00;0.0000;832.84
+2026-12-05 10:00;Principal;COMPRA;Compra de 0,000181 BTC a R$ 245.139,00;-44.46;0.0667;788.38
+2026-12-05 10:00;Principal;COMPRA;Compra de 0,003241 ETH a R$ 7.573,15;-24.58;0.0369;763.80
+2026-12-05 10:00;Principal;COMPRA;Compra de 0,037685 SOL a R$ 319,30;-12.05;0.0181;751.75
