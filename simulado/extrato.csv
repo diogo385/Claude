@@ -37,3 +37,4 @@ data_hora;conta;tipo;descricao;valor;taxa;saldo_reais
 2026-12-05 10:00;Principal;COMPRA;Compra de 0,003241 ETH a R$ 7.573,15;-24.58;0.0369;763.80
 2026-12-05 10:00;Principal;COMPRA;Compra de 0,037685 SOL a R$ 319,30;-12.05;0.0181;751.75
 2026-12-05 14:45;Principal;VENDA;Venda de 0,000039 BTC a R$ 263.922,00;10.17;0.0153;761.92
+2026-12-09 09:45;Principal;VENDA;Venda de 0,000041 BTC a R$ 282.619,00;11.61;0.0174;773.53
