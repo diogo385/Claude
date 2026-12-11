@@ -21,8 +21,8 @@
   "gatilho_extra": 0.01,
   "max_ops_dia": 20,
   "carteira": {
-    "reais": 321.208078585492,
-    "btc": 0.0012547197903699705,
+    "reais": 311.01490337848054,
+    "btc": 0.001293403530489698,
     "eth": 0.018510302788123757,
     "sol": 0.23414343689973932,
     "xrp": 9.202764976958527,
@@ -39,27 +39,27 @@
     "link": 0.5787287480680062
   },
   "pico": 1029.3669378722877,
-  "operacoes": 15,
-  "rebalanceamentos": 9,
-  "taxas": 1.2710965584233327,
-  "ultima_execucao": "2026-12-11T11:00:24.164849-03:00",
+  "operacoes": 16,
+  "rebalanceamentos": 10,
+  "taxas": 1.2863863212338498,
+  "ultima_execucao": "2026-12-11T12:00:24.637382-03:00",
   "ops_dia": {
     "data": "2026-12-11",
-    "n": 0
+    "n": 1
   },
   "ultimo_resumo": "2026-12-11",
   "ultimos_precos": {
-    "btc": 267715.0,
-    "eth": 8291.69,
-    "sol": 327.3,
-    "xrp": 4.42,
-    "bnb": 2539.0,
-    "link": 40.6,
-    "ltc": 214.9,
-    "doge": 0.2692,
-    "ada": 0.717,
-    "avax": 32.4,
-    "near": 15.1
+    "btc": 263105.0,
+    "eth": 8149.22,
+    "sol": 322.7,
+    "xrp": 4.381,
+    "bnb": 2498.0,
+    "link": 39.92,
+    "ltc": 212.5,
+    "doge": 0.265,
+    "ada": 0.709,
+    "avax": 31.95,
+    "near": 14.52
   },
   "reserva": {
     "saldo": 375.0,
@@ -79,7 +79,7 @@
   "investido": 1125.0,
   "capital_total": 1850.0,
   "pico_cota": 1.0135837777383943,
-  "ops_periodo": 0,
+  "ops_periodo": 1,
   "satelite": {
     "inicio": "2026-11-25T11:31:09.031466-03:00",
     "aporte": 250.0,
@@ -144,40 +144,35 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.1566,
-        "repique": 0.0914
+        "queda": 0.166,
+        "repique": 0.0792
       },
       "doge": {
         "status": "caindo",
-        "queda": 0.2052,
+        "queda": 0.2176,
         "repique": 0.0
       },
       "ada": {
         "status": "caindo",
-        "queda": 0.1545,
+        "queda": 0.1639,
         "repique": 0.0
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.1378,
-        "repique": 0.0119
+        "queda": 0.1498,
+        "repique": 0.0
       },
       "near": {
         "status": "caindo",
-        "queda": 0.2514,
-        "repique": 0.0223
+        "queda": 0.2801,
+        "repique": 0.0
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-11T11:00:24.164849-03:00",
-  "ultimo_salvamento": "2026-12-11T11:00:24.164849-03:00",
+  "ultima_checagem_carteiras": "2026-12-11T12:00:24.637382-03:00",
+  "ultimo_salvamento": "2026-12-11T12:00:24.637382-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2026-12-10T11:00:25.794097-03:00",
-      1701.86,
-      1850.0
-    ],
     [
       "2026-12-10T12:00:25.655885-03:00",
       1698.13,
@@ -297,10 +292,15 @@
       "2026-12-11T11:00:24.164849-03:00",
       1677.74,
       1850.0
+    ],
+    [
+      "2026-12-11T12:00:24.637382-03:00",
+      1662.92,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0142,
+  "queda_24h": 0.0221,
   "tendencia": {
     "btc": {
       "alta": false,
