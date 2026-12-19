@@ -42,18 +42,18 @@
   "operacoes": 18,
   "rebalanceamentos": 12,
   "taxas": 1.3173597061395812,
-  "ultima_execucao": "2026-12-19T06:30:19.560879-03:00",
+  "ultima_execucao": "2026-12-19T07:00:23.073124-03:00",
   "ops_dia": {
     "data": "2026-12-19",
     "n": 0
   },
-  "ultimo_resumo": "2026-12-18",
+  "ultimo_resumo": "2026-12-19",
   "ultimos_precos": {
-    "btc": 268143.0,
-    "eth": 8934.7,
-    "sol": 344.2,
-    "xrp": 4.544,
-    "bnb": 2591.0,
+    "btc": 268371.0,
+    "eth": 8939.87,
+    "sol": 343.2,
+    "xrp": 4.542,
+    "bnb": 2598.0,
     "link": 45.51,
     "ltc": 248.3,
     "doge": 0.2857,
@@ -79,7 +79,7 @@
   "investido": 1125.0,
   "capital_total": 1850.0,
   "pico_cota": 1.0135837777383943,
-  "ops_periodo": 1,
+  "ops_periodo": 0,
   "satelite": {
     "inicio": "2026-11-25T11:31:09.031466-03:00",
     "aporte": 250.0,
@@ -169,8 +169,8 @@
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-19T06:30:19.560879-03:00",
-  "ultimo_salvamento": "2026-12-19T06:30:19.560879-03:00",
+  "ultima_checagem_carteiras": "2026-12-19T07:00:23.073124-03:00",
+  "ultimo_salvamento": "2026-12-19T07:00:23.073124-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
     [
@@ -297,10 +297,15 @@
       "2026-12-19T06:30:19.560879-03:00",
       1717.65,
       1850.0
+    ],
+    [
+      "2026-12-19T07:00:23.073124-03:00",
+      1717.88,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0013,
+  "queda_24h": 0.0012,
   "tendencia": {
     "btc": {
       "alta": false,
