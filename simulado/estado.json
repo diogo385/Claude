@@ -42,24 +42,24 @@
   "operacoes": 18,
   "rebalanceamentos": 12,
   "taxas": 1.3173597061395812,
-  "ultima_execucao": "2026-12-22T05:00:23.073062-03:00",
+  "ultima_execucao": "2026-12-22T06:00:23.188329-03:00",
   "ops_dia": {
     "data": "2026-12-22",
     "n": 0
   },
   "ultimo_resumo": "2026-12-21",
   "ultimos_precos": {
-    "btc": 254120.0,
-    "eth": 8207.75,
-    "sol": 321.8,
-    "xrp": 4.19,
-    "bnb": 2482.0,
+    "btc": 257670.0,
+    "eth": 8350.54,
+    "sol": 325.3,
+    "xrp": 4.243,
+    "bnb": 2510.0,
     "link": 42.46,
-    "ltc": 233.5,
-    "doge": 0.2663,
-    "ada": 0.697,
-    "avax": 31.95,
-    "near": 11.85
+    "ltc": 233.4,
+    "doge": 0.2692,
+    "ada": 0.705,
+    "avax": 32.2,
+    "near": 11.89
   },
   "reserva": {
     "saldo": 375.0,
@@ -144,40 +144,35 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.0763,
+        "queda": 0.0767,
         "repique": 0.0
       },
       "doge": {
         "status": "normal",
-        "queda": 0.0839,
-        "repique": 0.0068
+        "queda": 0.074,
+        "repique": 0.0178
       },
       "ada": {
-        "status": "caindo",
-        "queda": 0.1006,
-        "repique": 0.0014
+        "status": "normal",
+        "queda": 0.0903,
+        "repique": 0.0129
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.0959,
-        "repique": 0.0
+        "queda": 0.0889,
+        "repique": 0.0078
       },
       "near": {
         "status": "caindo",
-        "queda": 0.3122,
-        "repique": 0.0
+        "queda": 0.3099,
+        "repique": 0.0034
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-22T05:00:23.073062-03:00",
-  "ultimo_salvamento": "2026-12-22T05:00:23.073062-03:00",
+  "ultima_checagem_carteiras": "2026-12-22T06:00:23.188329-03:00",
+  "ultimo_salvamento": "2026-12-22T06:00:23.188329-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2026-12-21T05:00:23.793737-03:00",
-      1691.85,
-      1850.0
-    ],
     [
       "2026-12-21T06:00:26.626200-03:00",
       1677.64,
@@ -297,10 +292,15 @@
       "2026-12-22T05:00:23.073062-03:00",
       1651.77,
       1850.0
+    ],
+    [
+      "2026-12-22T06:00:23.188329-03:00",
+      1662.03,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0237,
+  "queda_24h": 0.0094,
   "tendencia": {
     "btc": {
       "alta": false,
