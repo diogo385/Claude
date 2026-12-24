@@ -42,23 +42,23 @@
   "operacoes": 19,
   "rebalanceamentos": 13,
   "taxas": 1.3333741797195067,
-  "ultima_execucao": "2026-12-24T01:00:21.985129-03:00",
+  "ultima_execucao": "2026-12-24T02:00:36.914504-03:00",
   "ops_dia": {
     "data": "2026-12-24",
     "n": 0
   },
   "ultimo_resumo": "2026-12-23",
   "ultimos_precos": {
-    "btc": 268142.0,
-    "eth": 8713.05,
-    "sol": 336.4,
-    "xrp": 4.436,
-    "bnb": 2576.0,
-    "link": 44.09,
+    "btc": 268786.0,
+    "eth": 8717.27,
+    "sol": 335.9,
+    "xrp": 4.445,
+    "bnb": 2583.0,
+    "link": 44.15,
     "ltc": 240.1,
-    "doge": 0.2842,
+    "doge": 0.2841,
     "ada": 0.726,
-    "avax": 33.19,
+    "avax": 33.09,
     "near": 12.5
   },
   "reserva": {
@@ -149,8 +149,8 @@
       },
       "doge": {
         "status": "normal",
-        "queda": 0.03,
-        "repique": 0.0745
+        "queda": 0.0304,
+        "repique": 0.0741
       },
       "ada": {
         "status": "normal",
@@ -159,8 +159,8 @@
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.0608,
-        "repique": 0.053
+        "queda": 0.0637,
+        "repique": 0.0498
       },
       "near": {
         "status": "sinal de compra (limite de 2 giros)",
@@ -169,15 +169,10 @@
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-24T01:00:21.985129-03:00",
-  "ultimo_salvamento": "2026-12-24T01:00:21.985129-03:00",
+  "ultima_checagem_carteiras": "2026-12-24T02:00:36.914504-03:00",
+  "ultimo_salvamento": "2026-12-24T02:00:36.914504-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2026-12-23T01:30:18.043385-03:00",
-      1687.74,
-      1850.0
-    ],
     [
       "2026-12-23T02:30:17.528687-03:00",
       1684.61,
@@ -297,10 +292,15 @@
       "2026-12-24T01:00:21.985129-03:00",
       1697.35,
       1850.0
+    ],
+    [
+      "2026-12-24T02:00:36.914504-03:00",
+      1698.15,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0008,
+  "queda_24h": 0.0003,
   "tendencia": {
     "btc": {
       "alta": false,
