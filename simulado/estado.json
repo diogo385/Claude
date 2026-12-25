@@ -38,27 +38,27 @@
     "bnb": 0.012481250000000001,
     "link": 0.5787287480680062
   },
-  "pico": 1032.881403500884,
+  "pico": 1036.1942348852963,
   "operacoes": 19,
   "rebalanceamentos": 13,
   "taxas": 1.3333741797195067,
-  "ultima_execucao": "2026-12-25T06:00:20.564659-03:00",
+  "ultima_execucao": "2026-12-25T07:00:22.304496-03:00",
   "ops_dia": {
     "data": "2026-12-25",
     "n": 0
   },
-  "ultimo_resumo": "2026-12-24",
+  "ultimo_resumo": "2026-12-25",
   "ultimos_precos": {
-    "btc": 284926.0,
-    "eth": 9074.75,
-    "sol": 352.6,
-    "xrp": 4.668,
-    "bnb": 2677.0,
-    "link": 45.36,
-    "ltc": 242.0,
-    "doge": 0.2889,
-    "ada": 0.753,
-    "avax": 34.11,
+    "btc": 286941.0,
+    "eth": 9090.4,
+    "sol": 353.3,
+    "xrp": 4.677,
+    "bnb": 2685.0,
+    "link": 45.51,
+    "ltc": 241.3,
+    "doge": 0.2893,
+    "ada": 0.761,
+    "avax": 34.37,
     "near": 13.0
   },
   "reserva": {
@@ -144,23 +144,23 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.0427,
-        "repique": 0.0346
+        "queda": 0.0455,
+        "repique": 0.0316
       },
       "doge": {
         "status": "normal",
-        "queda": 0.014,
-        "repique": 0.0808
+        "queda": 0.0126,
+        "repique": 0.0823
       },
       "ada": {
         "status": "normal",
-        "queda": 0.0284,
-        "repique": 0.085
+        "queda": 0.0181,
+        "repique": 0.0965
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.0348,
-        "repique": 0.0822
+        "queda": 0.0274,
+        "repique": 0.0904
       },
       "near": {
         "status": "sinal de compra (limite de 2 giros)",
@@ -169,15 +169,10 @@
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-25T06:00:20.564659-03:00",
-  "ultimo_salvamento": "2026-12-25T06:00:20.564659-03:00",
+  "ultima_checagem_carteiras": "2026-12-25T07:00:22.304496-03:00",
+  "ultimo_salvamento": "2026-12-25T07:00:22.304496-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2026-12-24T06:00:24.504967-03:00",
-      1713.61,
-      1850.0
-    ],
     [
       "2026-12-24T07:00:29.952947-03:00",
       1718.47,
@@ -296,6 +291,11 @@
     [
       "2026-12-25T06:00:20.564659-03:00",
       1738.9,
+      1850.0
+    ],
+    [
+      "2026-12-25T07:00:22.304496-03:00",
+      1742.96,
       1850.0
     ]
   ],
