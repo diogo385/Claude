@@ -42,24 +42,24 @@
   "operacoes": 19,
   "rebalanceamentos": 13,
   "taxas": 1.3333741797195067,
-  "ultima_execucao": "2026-12-26T10:00:37.818417-03:00",
+  "ultima_execucao": "2026-12-26T11:00:21.453030-03:00",
   "ops_dia": {
     "data": "2026-12-26",
     "n": 0
   },
   "ultimo_resumo": "2026-12-26",
   "ultimos_precos": {
-    "btc": 281277.0,
-    "eth": 8987.05,
-    "sol": 342.3,
-    "xrp": 4.588,
-    "bnb": 2663.0,
-    "link": 44.57,
-    "ltc": 240.1,
-    "doge": 0.281,
+    "btc": 282347.0,
+    "eth": 9010.65,
+    "sol": 344.1,
+    "xrp": 4.616,
+    "bnb": 2667.0,
+    "link": 44.79,
+    "ltc": 240.4,
+    "doge": 0.2815,
     "ada": 0.724,
     "avax": 32.68,
-    "near": 12.67
+    "near": 12.71
   },
   "reserva": {
     "saldo": 375.0,
@@ -144,13 +144,13 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.0502,
-        "repique": 0.0265
+        "queda": 0.0491,
+        "repique": 0.0278
       },
       "doge": {
         "status": "normal",
-        "queda": 0.041,
-        "repique": 0.0218
+        "queda": 0.0392,
+        "repique": 0.0236
       },
       "ada": {
         "status": "normal",
@@ -164,13 +164,13 @@
       },
       "near": {
         "status": "sinal de compra (limite de 2 giros)",
-        "queda": 0.1375,
-        "repique": 0.0445
+        "queda": 0.1348,
+        "repique": 0.0478
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-26T10:00:37.818417-03:00",
-  "ultimo_salvamento": "2026-12-26T10:00:37.818417-03:00",
+  "ultima_checagem_carteiras": "2026-12-26T11:00:21.453030-03:00",
+  "ultimo_salvamento": "2026-12-26T11:00:21.453030-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
     [
@@ -292,10 +292,15 @@
       "2026-12-26T10:00:37.818417-03:00",
       1722.14,
       1850.0
+    ],
+    [
+      "2026-12-26T11:00:21.453030-03:00",
+      1725.06,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0091,
+  "queda_24h": 0.0074,
   "tendencia": {
     "btc": {
       "alta": false,
