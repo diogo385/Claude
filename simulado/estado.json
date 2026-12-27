@@ -42,24 +42,24 @@
   "operacoes": 19,
   "rebalanceamentos": 13,
   "taxas": 1.3333741797195067,
-  "ultima_execucao": "2026-12-27T16:00:22.902191-03:00",
+  "ultima_execucao": "2026-12-27T17:00:20.115277-03:00",
   "ops_dia": {
     "data": "2026-12-27",
     "n": 0
   },
   "ultimo_resumo": "2026-12-27",
   "ultimos_precos": {
-    "btc": 286401.0,
-    "eth": 9167.63,
-    "sol": 348.8,
-    "xrp": 4.596,
+    "btc": 286343.0,
+    "eth": 9178.34,
+    "sol": 348.6,
+    "xrp": 4.605,
     "bnb": 2691.0,
-    "link": 45.26,
-    "ltc": 242.0,
+    "link": 45.3,
+    "ltc": 243.1,
     "doge": 0.2799,
-    "ada": 0.723,
-    "avax": 33.2,
-    "near": 12.88
+    "ada": 0.722,
+    "avax": 33.17,
+    "near": 12.78
   },
   "reserva": {
     "saldo": 375.0,
@@ -144,8 +144,8 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.0427,
-        "repique": 0.0228
+        "queda": 0.0384,
+        "repique": 0.0275
       },
       "doge": {
         "status": "normal",
@@ -154,23 +154,23 @@
       },
       "ada": {
         "status": "normal",
-        "queda": 0.0671,
-        "repique": 0.0056
+        "queda": 0.0684,
+        "repique": 0.0042
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.0606,
-        "repique": 0.0209
+        "queda": 0.0614,
+        "repique": 0.02
       },
       "near": {
-        "status": "sinal de compra (limite de 2 giros)",
-        "queda": 0.1178,
-        "repique": 0.0337
+        "status": "caindo",
+        "queda": 0.1247,
+        "repique": 0.0257
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-27T16:00:22.902191-03:00",
-  "ultimo_salvamento": "2026-12-27T16:00:22.902191-03:00",
+  "ultima_checagem_carteiras": "2026-12-27T17:00:20.115277-03:00",
+  "ultimo_salvamento": "2026-12-27T17:00:20.115277-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
     [
@@ -291,6 +291,11 @@
     [
       "2026-12-27T16:00:22.902191-03:00",
       1736.02,
+      1850.0
+    ],
+    [
+      "2026-12-27T17:00:20.115277-03:00",
+      1736.18,
       1850.0
     ]
   ],
