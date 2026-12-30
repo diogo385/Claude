@@ -42,24 +42,24 @@
   "operacoes": 20,
   "rebalanceamentos": 14,
   "taxas": 1.348477951671284,
-  "ultima_execucao": "2026-12-29T23:00:20.502177-03:00",
+  "ultima_execucao": "2026-12-30T00:00:20.967880-03:00",
   "ops_dia": {
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "n": 0
   },
   "ultimo_resumo": "2026-12-29",
   "ultimos_precos": {
-    "btc": 273906.0,
-    "eth": 8756.39,
-    "sol": 337.8,
-    "xrp": 4.263,
-    "bnb": 2598.0,
-    "link": 42.11,
-    "ltc": 224.4,
-    "doge": 0.2635,
-    "ada": 0.7,
-    "avax": 31.34,
-    "near": 13.17
+    "btc": 274316.0,
+    "eth": 8739.68,
+    "sol": 337.9,
+    "xrp": 4.255,
+    "bnb": 2591.0,
+    "link": 41.87,
+    "ltc": 224.8,
+    "doge": 0.262,
+    "ada": 0.696,
+    "avax": 31.4,
+    "near": 13.05
   },
   "reserva": {
     "saldo": 375.0,
@@ -114,7 +114,7 @@
       "near": 2.439828955406231
     },
     "ops_dia": {
-      "data": "2026-12-29",
+      "data": "2026-12-30",
       "n": 0
     },
     "rebalanceamentos": 0,
@@ -144,33 +144,33 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.1123,
-        "repique": 0.0067
+        "queda": 0.1108,
+        "repique": 0.0085
       },
       "doge": {
         "status": "caindo",
-        "queda": 0.1007,
-        "repique": 0.0104
+        "queda": 0.1058,
+        "repique": 0.0046
       },
       "ada": {
-        "status": "normal",
-        "queda": 0.0968,
-        "repique": 0.0116
+        "status": "caindo",
+        "queda": 0.1019,
+        "repique": 0.0058
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.1132,
-        "repique": 0.0022
+        "queda": 0.1115,
+        "repique": 0.0042
       },
       "near": {
         "status": "normal",
-        "queda": 0.0593,
-        "repique": 0.1058
+        "queda": 0.0679,
+        "repique": 0.0957
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-29T23:00:20.502177-03:00",
-  "ultimo_salvamento": "2026-12-29T23:00:20.502177-03:00",
+  "ultima_checagem_carteiras": "2026-12-30T00:00:20.967880-03:00",
+  "ultimo_salvamento": "2026-12-30T00:00:20.967880-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
     [
@@ -297,22 +297,27 @@
       "2026-12-29T23:00:20.502177-03:00",
       1691.99,
       1850.0
+    ],
+    [
+      "2026-12-30T00:00:20.967880-03:00",
+      1691.41,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0109,
+  "queda_24h": 0.0113,
   "tendencia": {
     "btc": {
       "alta": false,
-      "fechamento": 278858.0,
-      "media": 361564.76
+      "fechamento": 273781.0,
+      "media": 361318.05
     },
     "eth": {
       "alta": false,
-      "fechamento": 8952.4,
-      "media": 10772.44105
+      "fechamento": 8754.15,
+      "media": 10773.87155
     },
-    "data": "2026-12-29"
+    "data": "2026-12-30"
   },
   "alvo_base": {
     "btc": 0.35,
