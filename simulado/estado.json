@@ -42,24 +42,24 @@
   "operacoes": 21,
   "rebalanceamentos": 15,
   "taxas": 1.3644323316783273,
-  "ultima_execucao": "2026-12-30T20:15:18.912484-03:00",
+  "ultima_execucao": "2026-12-30T21:15:15.638267-03:00",
   "ops_dia": {
     "data": "2026-12-30",
     "n": 1
   },
   "ultimo_resumo": "2026-12-30",
   "ultimos_precos": {
-    "btc": 286174.0,
-    "eth": 9093.74,
-    "sol": 345.0,
-    "xrp": 4.322,
-    "bnb": 2656.0,
-    "link": 43.2,
-    "ltc": 228.6,
-    "doge": 0.2684,
-    "ada": 0.718,
-    "avax": 32.12,
-    "near": 14.71
+    "btc": 285901.0,
+    "eth": 9140.44,
+    "sol": 345.2,
+    "xrp": 4.324,
+    "bnb": 2652.0,
+    "link": 43.74,
+    "ltc": 229.5,
+    "doge": 0.2689,
+    "ada": 0.724,
+    "avax": 32.09,
+    "near": 14.7
   },
   "reserva": {
     "saldo": 375.0,
@@ -144,40 +144,35 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.0957,
-        "repique": 0.0256
+        "queda": 0.0922,
+        "repique": 0.0296
       },
       "doge": {
         "status": "normal",
-        "queda": 0.084,
-        "repique": 0.0291
+        "queda": 0.0823,
+        "repique": 0.0311
       },
       "ada": {
         "status": "normal",
-        "queda": 0.0735,
-        "repique": 0.0376
+        "queda": 0.0658,
+        "repique": 0.0462
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.0911,
-        "repique": 0.0305
+        "queda": 0.092,
+        "repique": 0.0295
       },
       "near": {
         "status": "normal",
         "queda": 0.0,
-        "repique": 0.2351
+        "repique": 0.2343
       }
     }
   },
-  "ultima_checagem_carteiras": "2026-12-30T20:15:18.912484-03:00",
-  "ultimo_salvamento": "2026-12-30T20:15:18.912484-03:00",
+  "ultima_checagem_carteiras": "2026-12-30T21:15:15.638267-03:00",
+  "ultimo_salvamento": "2026-12-30T21:15:15.638267-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2026-12-29T21:00:20.781369-03:00",
-      1691.57,
-      1850.0
-    ],
     [
       "2026-12-29T22:00:22.894988-03:00",
       1693.11,
@@ -296,6 +291,11 @@
     [
       "2026-12-30T20:15:18.912484-03:00",
       1725.61,
+      1850.0
+    ],
+    [
+      "2026-12-30T21:15:15.638267-03:00",
+      1727.01,
       1850.0
     ]
   ],
