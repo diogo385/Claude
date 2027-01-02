@@ -44,3 +44,4 @@ data_hora;conta;tipo;descricao;valor;taxa;saldo_reais
 2026-12-22 18:30;Principal;VENDA;Venda de 0,000039 BTC a R$ 270.993,00;10.66;0.0160;774.23
 2026-12-28 05:45;Principal;COMPRA;Compra de 2,3028 XRP a R$ 4,3660;-10.07;0.0151;764.16
 2026-12-30 20:15;Principal;VENDA;Venda de 0,000037 BTC a R$ 286.174,00;10.62;0.0160;774.78
+2027-01-01 21:30;Principal;COMPRA;Compra de 0,000038 BTC a R$ 268.038,00;-10.32;0.0155;764.46
