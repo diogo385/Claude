@@ -42,24 +42,24 @@
   "operacoes": 22,
   "rebalanceamentos": 16,
   "taxas": 1.3799150394534287,
-  "ultima_execucao": "2027-01-02T04:30:27.891837-03:00",
+  "ultima_execucao": "2027-01-02T05:30:13.866417-03:00",
   "ops_dia": {
     "data": "2027-01-02",
     "n": 0
   },
   "ultimo_resumo": "2027-01-01",
   "ultimos_precos": {
-    "btc": 269778.0,
-    "eth": 8772.1,
-    "sol": 330.8,
-    "xrp": 4.123,
+    "btc": 269153.0,
+    "eth": 8733.37,
+    "sol": 330.0,
+    "xrp": 4.097,
     "bnb": 2567.0,
-    "link": 40.83,
-    "ltc": 219.6,
-    "doge": 0.2519,
-    "ada": 0.685,
-    "avax": 30.7,
-    "near": 14.19
+    "link": 40.47,
+    "ltc": 218.6,
+    "doge": 0.25,
+    "ada": 0.676,
+    "avax": 30.33,
+    "near": 13.96
   },
   "reserva": {
     "saldo": 375.0,
@@ -144,40 +144,35 @@
     "sinais": {
       "ltc": {
         "status": "posição aberta",
-        "queda": 0.1313,
+        "queda": 0.1353,
         "repique": 0.0
       },
       "doge": {
         "status": "caindo",
-        "queda": 0.1403,
-        "repique": 0.0088
+        "queda": 0.1468,
+        "repique": 0.0012
       },
       "ada": {
         "status": "caindo",
-        "queda": 0.1161,
-        "repique": 0.0044
+        "queda": 0.1277,
+        "repique": 0.0
       },
       "avax": {
         "status": "posição aberta",
-        "queda": 0.1313,
-        "repique": 0.0043
+        "queda": 0.1418,
+        "repique": 0.0
       },
       "near": {
-        "status": "normal",
-        "queda": 0.0962,
-        "repique": 0.0566
+        "status": "sinal de compra (limite de 2 giros)",
+        "queda": 0.1108,
+        "repique": 0.0325
       }
     }
   },
-  "ultima_checagem_carteiras": "2027-01-02T04:30:27.891837-03:00",
-  "ultimo_salvamento": "2027-01-02T04:30:27.891837-03:00",
+  "ultima_checagem_carteiras": "2027-01-02T05:30:13.866417-03:00",
+  "ultimo_salvamento": "2027-01-02T05:30:13.866417-03:00",
   "tg_offset": 324349881,
   "valores_24h": [
-    [
-      "2027-01-01T05:00:17.858073-03:00",
-      1724.0,
-      1850.0
-    ],
     [
       "2027-01-01T06:00:19.216934-03:00",
       1724.33,
@@ -297,10 +292,15 @@
       "2027-01-02T04:30:27.891837-03:00",
       1680.39,
       1850.0
+    ],
+    [
+      "2027-01-02T05:30:13.866417-03:00",
+      1675.9,
+      1850.0
     ]
   ],
   "trava_queda": false,
-  "queda_24h": 0.0324,
+  "queda_24h": 0.035,
   "tendencia": {
     "btc": {
       "alta": false,
